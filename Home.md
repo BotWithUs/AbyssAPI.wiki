@@ -2,12 +2,10 @@
 
 Download the <a href="https://abyss.ninja/download"><strong> Abyss Bot</strong></a> from the abyss website.
 
-Download <a href="https://jdk.java.net/18/"><strong> java jre.</strong></a>
-*note make sure your getting 64 bit java.
+
 
 # Setting up Abyss.
-First, you will need to download the files above and have them ready for this guide. Please remember where you saved these files.
-Go to the directory where you saved your downloads and install Java JRE. Once you have installed JRE, we will launch Abyss.
+First, you will need to download the files above and have them ready for this guide. 
 
 
 ![launch kraken](https://i.imgur.com/edfsa24.png)
@@ -15,15 +13,6 @@ Go to the directory where you saved your downloads and install Java JRE. Once yo
 Once you have logged into your user account, you should see the create session screen.
 
 ![create session screen](https://i.imgur.com/VANwdBs.png)
-
-You can skip this part if you have already set your JVM.dll path. Go to File then Settings. You should notice that the second slot is empty.
-
-![empty jvm.dll](https://i.imgur.com/5DARum4.png)
-
-We are going to fill this in with the jvm.dll location. jvm.dll Should be located at C:\Program Files\Java. Once you have gotten to this directory, you should find the version of JRE you have installed it should read out like "jre1.8.0_321". We will be going into \bin\server to find the jvm.dll. The full path is C:\Program Files\Java\jre1.8.0_321\bin\server. Copy the path and paste it into the jvm.dll field. Make sure to add \jvm.dll at the end of the directory.
-*note make sure your getting 64 bit java. C:\Program Files not C:\Program Files (x86)
-
-![jvm.dll placement](https://i.imgur.com/UnafnRl.png)
 
 ***
 
